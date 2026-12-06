@@ -51,6 +51,7 @@ Upload a podcast, webinar or stream and get vertical clips with captions and ref
 
 - [2short.ai](https://www.2short.ai/) - Turns YouTube videos into Shorts with face tracking and captions.
 - [Choppity](https://www.choppity.com/) - Finds clip-worthy moments in long videos and captions them.
+- [Clipping AI](https://clippingai.co/) - Paste a YouTube, Twitch, Kick or TikTok link and get short clips of the best moments with captions.
 - [Eklipse](https://eklipse.gg/) - Pulls highlights out of Twitch and YouTube gaming streams.
 - [Klap](https://klap.app/) - Converts long videos into TikToks, Reels and Shorts.
 - [Minvo](https://www.minvo.pro/) - Clips and captions long videos for social media.
