@@ -185,6 +185,7 @@ Assemble a video from a script, blog post or prompt using stock footage, voiceov
 
 Let a coding agent such as Claude Code or Codex do the editing. Most of these projects are less than two years old, so expect rough edges.
 
+- [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop editor with a built-in MCP server, so AI agents and people edit the same multitrack timeline. Still in preview.
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - MCP server that lets an AI assistant control DaVinci Resolve Studio.
 - [Diffusion Studio Editor](https://github.com/diffusionstudio/editor) - Video editor designed to be driven by agents.
 - [Director](https://github.com/video-db/Director) - Framework for building video agents on top of VideoDB.
