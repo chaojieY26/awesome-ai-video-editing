@@ -44,6 +44,7 @@ Every link was checked by hand in December 2026. Open-source projects are only l
 - [Riverside](https://riverside.fm/) - Records remote interviews in high quality, then lets you edit by transcript and pull short clips automatically.
 - [Runway](https://runwayml.com/) - AI video platform best known for its generation models, with tools for editing and transforming existing footage.
 - [VEED](https://www.veed.io/) - Browser editor with auto subtitles, background noise removal and eye contact correction.
+- [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor where you describe the edit in chat and an agent builds it on a real, editable timeline you can review and adjust by hand.
 
 ### Long Videos to Short Clips
 
