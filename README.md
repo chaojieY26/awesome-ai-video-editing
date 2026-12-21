@@ -84,6 +84,7 @@ Tools for talking-head videos, podcasts and interviews. Several run as plugins i
 - [Simon Says](https://www.simonsaysai.com/) - Transcription, subtitles and translation with extensions for Premiere Pro and Final Cut Pro.
 - [Sonix](https://www.sonix.ai/) - Automated transcription in 50+ languages with a browser-based editor.
 - [Submagic](https://www.submagic.co/) - Animated captions, emojis and B-roll for short-form videos.
+- [TranscribeFile](https://transcribefile.com/) - Free transcription and SRT or VTT subtitles that run in the browser, so the video is not uploaded.
 - [Trint](https://www.trint.com/) - Transcription and story-building workflow for newsrooms and media teams.
 - [Zubtitle](https://www.zubtitle.com/) - Adds captions and headlines to talking videos for social media.
 
