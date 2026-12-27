@@ -102,6 +102,7 @@ Tools for talking-head videos, podcasts and interviews. Several run as plugins i
 - [Adobe Enhance Speech](https://podcast.adobe.com/enhance) - Free web tool that makes speech recorded in a noisy room sound like a studio recording.
 - [Auphonic](https://auphonic.com/) - Audio post-production for video and podcasts: leveling, noise reduction and loudness normalization.
 - [Topaz Video](https://www.topazlabs.com/topaz-video) - Upscaling, denoising, stabilization and frame interpolation for old or low-quality footage.
+- [VidTidy](https://vidtidy.cn) - Online cleanup for your own footage: AI subtitle/watermark-region removal and HD restoration, freemium with 50 free credits on signup (Chinese-language site, also offers an MCP server).
 
 ### Script or Article to Video
 
